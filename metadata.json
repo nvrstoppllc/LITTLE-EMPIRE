@@ -1,0 +1,7 @@
+{
+  "name": "Pro Uniform Photography Engine",
+  "description": "Transform 7v7 uniform mockups into high-end, realistic product photoshoot images for e-commerce and catalogs.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
